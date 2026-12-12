@@ -22,7 +22,7 @@ that work progresses inside-out in verifiable, parallel waves with zero cyclic
 dependencies, zero file-ownership collisions, strict semantic dependency
 ordering, and a live visual progress map.
 
-Live viewer repository: `https://github.com/zedlanguage/make-no-mistakes`
+Live viewer repository: `https://github.com/ZedPL/make-no-mistakes`
 
 ### User Override Precedence
 
